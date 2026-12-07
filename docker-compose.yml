@@ -1,0 +1,6 @@
+services:
+  app:
+    build: .
+    image: saggusaab24/docker-labs:python-lab
+    container_name: latest-python-build
+
